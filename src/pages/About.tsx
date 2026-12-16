@@ -5,6 +5,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Target, Eye, Shield, Users, Award, Scale, ArrowRight } from "lucide-react";
 import Logo from "../img/logo2.jpeg";
 import PuneetImg from "../img/puneet.jpeg";
+import PragyaImg from "../img/priya.jpeg";
 
 const About = () => {
   const values = [
@@ -31,12 +32,14 @@ const About = () => {
   ];
 
   const milestones = [
-    { year: "2018", event: "Advocate Puneet Kumar Pathak begins legal practice" },
-    { year: "2020", event: "Expanded practice areas to include corporate and commercial law" },
+    { year: "2019", event: "[Milestone pending — content to be supplied by firm]" },
+    { year: "2020", event: "[Milestone pending — content to be supplied by firm]" },
+    { year: "2021", event: "[Milestone pending — content to be supplied by firm]" },
     { year: "2022", event: "Samvidhi Legal Solutions LLP formally established" },
-    { year: "2023", event: "Crossed 300+ successfully handled cases" },
-    { year: "2024", event: "Team expanded with specialized advocates joining the firm" },
-    { year: "2025", event: "Crossed 500+ cases and expanded digital legal services" },
+    { year: "2023", event: "[Milestone pending — content to be supplied by firm]" },
+    { year: "2024", event: "[Milestone pending — content to be supplied by firm]" },
+    { year: "2025", event: "[Milestone pending — content to be supplied by firm]" },
+    { year: "2026", event: "[Milestone pending — content to be supplied by firm]" },
   ];
 
   return (
@@ -68,7 +71,7 @@ const About = () => {
             <div className="space-y-6">
               <h2 className="text-4xl font-serif font-bold text-royal-blue">Our Story</h2>
               <p className="text-lg text-gray-600 leading-relaxed">
-                Samvidhi Legal Solutions LLP was founded by Advocate Puneet Kumar Pathak with a clear vision — to create a law firm that truly puts clients first. The name "Samvidhi" is derived from the Sanskrit concept of lawful arrangement and constitutional order, reflecting our commitment to justice through proper legal channels.
+                Samvidhi Legal Solutions LLP was founded by Advocate Pragya Pathak with a clear vision — to create a law firm that truly puts clients first. The name "Samvidhi" is derived from the Sanskrit concept of lawful arrangement and constitutional order, reflecting our commitment to justice through proper legal channels.
               </p>
               <p className="text-lg text-gray-600 leading-relaxed">
                 What started as an individual legal practice has grown into a trusted multi-disciplinary law firm serving clients across Uttar Pradesh. Our team handles cases ranging from civil and criminal litigation to corporate advisory, family disputes, and property matters.
@@ -91,12 +94,12 @@ const About = () => {
       {/* Founder Section */}
       <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20">
             <div className="flex justify-center lg:justify-start">
               <div className="relative">
                 <img
-                  src={PuneetImg}
-                  alt="Advocate Puneet Kumar Pathak"
+                  src={PragyaImg}
+                  alt="Advocate Pragya Pathak"
                   className="rounded-lg shadow-2xl w-80 h-auto"
                 />
                 <div className="absolute -bottom-4 -right-4 bg-law-gold text-royal-blue px-6 py-3 rounded-lg font-semibold shadow-lg">
@@ -106,18 +109,46 @@ const About = () => {
             </div>
             <div className="space-y-6">
               <h2 className="text-4xl font-serif font-bold text-royal-blue">
-                Advocate Puneet Kumar Pathak
+                Advocate Pragya Pathak
               </h2>
               <p className="text-law-gold font-semibold text-lg">Founder & Managing Partner</p>
               <p className="text-lg text-gray-600 leading-relaxed">
-                Advocate Puneet Kumar Pathak is the driving force behind Samvidhi Legal Solutions LLP. With years of experience in civil litigation, criminal defense, and corporate advisory, he has built a reputation for thorough legal research, strategic advocacy, and unwavering dedication to his clients.
+                Advocate Pragya Pathak is the driving force behind Samvidhi Legal Solutions LLP. With years of experience across diverse legal practice areas, she has built a reputation for thorough legal research, strategic advocacy, and unwavering dedication to her clients.
               </p>
               <p className="text-lg text-gray-600 leading-relaxed">
-                Puneet's approach to law is rooted in the belief that every individual deserves access to quality legal representation. He is known for his meticulous preparation, courtroom confidence, and ability to simplify complex legal matters for his clients.
+                Pragya's approach to law is rooted in the belief that every individual deserves access to quality legal representation. She is known for her meticulous preparation, courtroom confidence, and ability to simplify complex legal matters for her clients.
               </p>
               <p className="text-lg text-gray-600 leading-relaxed">
-                Under his leadership, Samvidhi Legal Solutions has successfully handled over 500 cases across various courts in Uttar Pradesh, earning the trust and respect of clients and peers alike.
+                Under her leadership, Samvidhi Legal Solutions has successfully handled numerous cases across various courts in Uttar Pradesh, earning the trust and respect of clients and peers alike.
               </p>
+            </div>
+          </div>
+
+          {/* Partner Section */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div className="space-y-6 order-2 lg:order-1">
+              <h2 className="text-4xl font-serif font-bold text-royal-blue">
+                Advocate Puneet Kumar Pathak
+              </h2>
+              <p className="text-law-gold font-semibold text-lg">Partner</p>
+              <p className="text-lg text-gray-600 leading-relaxed">
+                Advocate Puneet Kumar Pathak is a key partner at Samvidhi Legal Solutions LLP. With deep expertise in civil litigation, criminal defense, and corporate advisory, he brings strategic legal thinking and dedication to every case.
+              </p>
+              <p className="text-lg text-gray-600 leading-relaxed">
+                Puneet is known for his meticulous preparation, courtroom confidence, and ability to deliver results. His practice encompasses civil disputes, criminal defense, corporate law, and constitutional matters.
+              </p>
+            </div>
+            <div className="flex justify-center lg:justify-end order-1 lg:order-2">
+              <div className="relative">
+                <img
+                  src={PuneetImg}
+                  alt="Advocate Puneet Kumar Pathak"
+                  className="rounded-lg shadow-2xl w-80 h-auto"
+                />
+                <div className="absolute -bottom-4 -left-4 bg-law-gold text-royal-blue px-6 py-3 rounded-lg font-semibold shadow-lg">
+                  Partner
+                </div>
+              </div>
             </div>
           </div>
         </div>

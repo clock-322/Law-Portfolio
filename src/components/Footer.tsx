@@ -25,11 +25,13 @@ const Footer = () => {
             <ul className="space-y-2">
               {[
                 { name: "About Us", path: "/about" },
-                { name: "Services", path: "/services" },
+                { name: "Our Practices", path: "/practices" },
+                { name: "Industries & Sectors", path: "/industries" },
+                { name: "Our Journey", path: "/our-journey" },
                 { name: "Our Team", path: "/attorneys" },
                 { name: "Testimonials", path: "/testimonials" },
                 { name: "Blog", path: "/blog" },
-                { name: "Contact", path: "/contact" },
+                { name: "Contact Us", path: "/contact" },
               ].map((link) => (
                 <li key={link.name}>
                   <Link
@@ -48,19 +50,19 @@ const Footer = () => {
             <h4 className="text-lg font-semibold text-law-gold">Practice Areas</h4>
             <ul className="space-y-2">
               {[
-                "Civil Litigation",
-                "Criminal Defense",
-                "Corporate & Commercial Law",
-                "Family & Matrimonial Law",
-                "Property & Real Estate Law",
-                "Consumer Protection",
+                { name: "Corporate & Commercial Law", path: "/practices#corporate-commercial" },
+                { name: "Banking, Finance & Markets", path: "/practices#banking-finance" },
+                { name: "Dispute Resolution", path: "/practices#dispute-resolution" },
+                { name: "Regulatory & Compliance", path: "/practices#regulatory-governance" },
+                { name: "Technology, IP & Data", path: "/practices#technology-ip" },
+                { name: "Online Dispute Resolution", path: "/odr" },
               ].map((area) => (
-                <li key={area}>
+                <li key={area.name}>
                   <Link
-                    to="/services"
+                    to={area.path}
                     className="text-gray-300 hover:text-law-gold transition-colors duration-200"
                   >
-                    {area}
+                    {area.name}
                   </Link>
                 </li>
               ))}
@@ -76,14 +78,14 @@ const Footer = () => {
                 <p className="text-gray-300">
                   Samvidhi Legal Solutions LLP
                   <br />
-                  Lucknow, Uttar Pradesh
+                  Gautam Buddha Nagar (Noida), Uttar Pradesh
                   <br />
                   India
                 </p>
               </div>
               <div className="flex items-center space-x-3">
                 <Phone className="w-5 h-5 text-law-gold" />
-                <p className="text-gray-300">+91 98765 43210</p>
+                <p className="text-gray-300">+91 94243 15606</p>
               </div>
               <div className="flex items-center space-x-3">
                 <Mail className="w-5 h-5 text-law-gold" />
@@ -92,8 +94,8 @@ const Footer = () => {
               <div className="flex items-start space-x-3">
                 <Clock className="w-5 h-5 text-law-gold mt-1" />
                 <div className="text-gray-300">
-                  <p>Mon-Sat: 9:00 AM - 7:00 PM</p>
-                  <p>Sun: By Appointment</p>
+                  <p>Mon-Fri: 9:00 AM - [Closing time TBC]</p>
+                  <p>Sat-Sun: By Appointment Only</p>
                 </div>
               </div>
             </div>

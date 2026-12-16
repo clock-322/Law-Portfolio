@@ -16,10 +16,12 @@ import {
   ArrowRight,
   Star,
   Phone,
+  MessageSquare,
 } from "lucide-react";
 import Logo from "../img/logo2.jpeg";
 import PuneetImg from "../img/puneet.jpeg";
 import PriyaImg from "../img/priya.jpeg";
+import ContactForm from "../components/ContactForm";
 
 const Home = () => {
   const practiceAreas = [
@@ -70,20 +72,20 @@ const Home = () => {
 
   const lawyers = [
     {
-      name: "Adv. Puneet Kumar Pathak",
+      name: "Adv. Pragya Pathak",
       role: "Founder & Managing Partner",
-      image: PuneetImg,
-      specialization: "Civil Litigation, Criminal Defense & Corporate Law",
-      description:
-        "A dedicated advocate with deep expertise in civil and criminal litigation. Puneet founded Samvidhi Legal Solutions LLP with a vision to make quality legal services accessible to all.",
-    },
-    {
-      name: "Adv. Pragya Phatak",
-      role: "Associate",
       image: PriyaImg,
       specialization: "Family Law, Consumer Protection & Property Disputes",
       description:
-        "An accomplished advocate specializing in family and matrimonial law. Pragya brings empathy and sharp legal acumen to every case she handles.",
+        "An accomplished advocate and the driving force behind Samvidhi Legal Solutions LLP. Pragya brings empathy, sharp legal acumen, and a vision to make quality legal services accessible to all.",
+    },
+    {
+      name: "Adv. Puneet Kumar Pathak",
+      role: "Partner",
+      image: PuneetImg,
+      specialization: "Civil Litigation, Criminal Defense & Corporate Law",
+      description:
+        "A dedicated advocate with deep expertise in civil and criminal litigation. Puneet plays a key role at Samvidhi Legal Solutions LLP, delivering strategic legal counsel to clients.",
     },
   ];
 
@@ -95,7 +97,7 @@ const Home = () => {
     },
     {
       name: "Sunita Verma",
-      text: "Puneet sir and his team guided me through a difficult divorce with compassion and strong legal support. Forever grateful.",
+      text: "Pragya ma'am and her team guided me through a difficult divorce with compassion and strong legal support. Forever grateful.",
       rating: 5,
     },
     {
@@ -125,6 +127,9 @@ const Home = () => {
           }}
         />
         <div className="relative z-10 container mx-auto px-4 text-center text-white">
+          <div className="flex justify-center mb-6 animate-fade-in">
+            <img src={Logo} alt="Samvidhi Legal Solutions LLP" className="h-24 md:h-32 w-auto rounded-lg shadow-lg" />
+          </div>
           <p className="text-law-gold text-lg md:text-xl font-medium mb-4 tracking-wider uppercase animate-fade-in">
             Samvidhi Legal Solutions LLP
           </p>
@@ -401,6 +406,76 @@ const Home = () => {
         </div>
       </section>
 
+      {/* Contact Form Section */}
+      <section className="py-20 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <div>
+              <div className="mb-8">
+                <h2 className="text-4xl font-serif font-bold text-royal-blue mb-4">
+                  Get in Touch
+                </h2>
+                <p className="text-lg text-gray-600 leading-relaxed">
+                  Have a legal question or need assistance? Fill out the form
+                  and our team will get back to you within 24 hours.
+                </p>
+              </div>
+              <ContactForm compact />
+            </div>
+            <div className="space-y-6">
+              <Card className="border-0 shadow-xl overflow-hidden">
+                <div className="bg-royal-blue p-8 text-white">
+                  <div className="flex items-center mb-4">
+                    <MessageSquare className="w-8 h-8 text-law-gold mr-3" />
+                    <h3 className="text-2xl font-serif font-bold">Why Contact Us?</h3>
+                  </div>
+                  <p className="text-gray-300 leading-relaxed mb-6">
+                    Our advocates will assess your case and provide you with an
+                    honest evaluation and the best course of action.
+                  </p>
+                  <div className="space-y-4">
+                    <div className="flex items-center">
+                      <div className="w-2 h-2 bg-law-gold rounded-full mr-3"></div>
+                      <span className="text-gray-300">No obligation initial discussion</span>
+                    </div>
+                    <div className="flex items-center">
+                      <div className="w-2 h-2 bg-law-gold rounded-full mr-3"></div>
+                      <span className="text-gray-300">Confidential discussion of your case</span>
+                    </div>
+                    <div className="flex items-center">
+                      <div className="w-2 h-2 bg-law-gold rounded-full mr-3"></div>
+                      <span className="text-gray-300">Expert legal opinion and strategy</span>
+                    </div>
+                    <div className="flex items-center">
+                      <div className="w-2 h-2 bg-law-gold rounded-full mr-3"></div>
+                      <span className="text-gray-300">Transparent fee structure discussion</span>
+                    </div>
+                  </div>
+                </div>
+              </Card>
+              <Card className="border-0 shadow-lg">
+                <CardContent className="p-6">
+                  <h4 className="text-lg font-serif font-bold text-royal-blue mb-3">Contact Information</h4>
+                  <div className="space-y-3 text-gray-600">
+                    <div className="flex items-center">
+                      <Phone className="w-5 h-5 text-law-gold mr-3" />
+                      <span>+91 94243 15606</span>
+                    </div>
+                    <div className="flex items-start">
+                      <Clock className="w-5 h-5 text-law-gold mr-3 mt-0.5" />
+                      <div>
+                        <p>Mon-Fri: 9:00 AM - [Closing time TBC]</p>
+                        <p>Sat-Sun: By Appointment Only</p>
+                      </div>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section
         className="py-20 relative"
@@ -424,7 +499,7 @@ const Home = () => {
               className="border-white text-white bg-transparent hover:bg-white hover:text-royal-blue font-semibold px-8 py-4 text-lg rounded-lg"
             >
               <Phone className="mr-2 w-5 h-5" />
-              +91 98765 43210
+              +91 94243 15606
             </Button>
           </div>
         </div>

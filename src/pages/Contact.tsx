@@ -1,41 +1,20 @@
-import React, { useState } from "react";
+import React from "react";
 import { Link } from "react-router-dom";
-import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Mail, Phone, MapPin, Clock, Send, MessageSquare } from "lucide-react";
+import { Mail, Phone, MapPin, Clock, MessageSquare } from "lucide-react";
+import ContactForm from "@/components/ContactForm";
 
 const Contact = () => {
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    phone: "",
-    subject: "",
-    caseType: "",
-    message: "",
-  });
-
-  const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
-  ) => {
-    setFormData({ ...formData, [e.target.name]: e.target.value });
-  };
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    alert("Thank you for contacting Samvidhi Legal Solutions LLP. We will get back to you within 24 hours.");
-    setFormData({ name: "", email: "", phone: "", subject: "", caseType: "", message: "" });
-  };
-
   const contactInfo = [
     {
       icon: MapPin,
       title: "Visit Us",
-      lines: ["Samvidhi Legal Solutions LLP", "Lucknow, Uttar Pradesh", "India"],
+      lines: ["Samvidhi Legal Solutions LLP", "Gautam Buddha Nagar (Noida), Uttar Pradesh", "India"],
     },
     {
       icon: Phone,
       title: "Call Us",
-      lines: ["+91 98765 43210", "+91 98765 43211"],
+      lines: ["+91 94243 15606"],
     },
     {
       icon: Mail,
@@ -45,7 +24,7 @@ const Contact = () => {
     {
       icon: Clock,
       title: "Working Hours",
-      lines: ["Mon-Sat: 9:00 AM - 7:00 PM", "Sunday: By Appointment"],
+      lines: ["Mon-Fri: 9:00 AM - [Closing time TBC]", "Sat-Sun: By Appointment Only"],
     },
   ];
 
@@ -116,115 +95,7 @@ const Contact = () => {
                 </p>
               </div>
 
-              <form onSubmit={handleSubmit} className="space-y-6">
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-2">
-                      Full Name *
-                    </label>
-                    <input
-                      type="text"
-                      name="name"
-                      value={formData.name}
-                      onChange={handleChange}
-                      required
-                      className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-law-gold focus:ring-1 focus:ring-law-gold transition-colors"
-                      placeholder="Your full name"
-                    />
-                  </div>
-                  <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-2">
-                      Email Address *
-                    </label>
-                    <input
-                      type="email"
-                      name="email"
-                      value={formData.email}
-                      onChange={handleChange}
-                      required
-                      className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-law-gold focus:ring-1 focus:ring-law-gold transition-colors"
-                      placeholder="your.email@example.com"
-                    />
-                  </div>
-                </div>
-
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-2">
-                      Phone Number *
-                    </label>
-                    <input
-                      type="tel"
-                      name="phone"
-                      value={formData.phone}
-                      onChange={handleChange}
-                      required
-                      className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-law-gold focus:ring-1 focus:ring-law-gold transition-colors"
-                      placeholder="+91 XXXXX XXXXX"
-                    />
-                  </div>
-                  <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-2">
-                      Case Type
-                    </label>
-                    <select
-                      name="caseType"
-                      value={formData.caseType}
-                      onChange={handleChange}
-                      className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-law-gold focus:ring-1 focus:ring-law-gold transition-colors bg-white"
-                    >
-                      <option value="">Select case type</option>
-                      <option value="civil">Civil Litigation</option>
-                      <option value="criminal">Criminal Defense</option>
-                      <option value="corporate">Corporate & Commercial</option>
-                      <option value="family">Family & Matrimonial</option>
-                      <option value="property">Property & Real Estate</option>
-                      <option value="consumer">Consumer Protection</option>
-                      <option value="documentation">Documentation & Drafting</option>
-                      <option value="other">Other</option>
-                    </select>
-                  </div>
-                </div>
-
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">
-                    Subject *
-                  </label>
-                  <input
-                    type="text"
-                    name="subject"
-                    value={formData.subject}
-                    onChange={handleChange}
-                    required
-                    className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-law-gold focus:ring-1 focus:ring-law-gold transition-colors"
-                    placeholder="Brief subject of your query"
-                  />
-                </div>
-
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">
-                    Message *
-                  </label>
-                  <textarea
-                    name="message"
-                    value={formData.message}
-                    onChange={handleChange}
-                    required
-                    rows={5}
-                    className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-law-gold focus:ring-1 focus:ring-law-gold transition-colors resize-none"
-                    placeholder="Describe your legal matter briefly..."
-                  />
-                </div>
-
-                <Button
-                  type="submit"
-                  size="lg"
-                  className="bg-law-gold hover:bg-law-gold/90 text-royal-blue font-semibold px-8 py-4 w-full md:w-auto"
-                >
-                  <Send className="mr-2 w-5 h-5" />
-                  Send Message
-                </Button>
-              </form>
+              <ContactForm />
             </div>
 
             {/* Right Column - Info */}
@@ -297,7 +168,7 @@ const Contact = () => {
         <div className="w-full h-96">
           <iframe
             title="Samvidhi Legal Solutions Location"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d227748.3825624477!2d80.77769935!3d26.8492635!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399bfd991f32b16b%3A0x93ccba8909978be7!2sLucknow%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1690000000000!5m2!1sen!2sin"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d225329.37509147027!2d77.2588469!3d28.5272803!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce5a43173357b%3A0x37ffce30c87cc03f!2sNoida%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1690000000000!5m2!1sen!2sin"
             width="100%"
             height="100%"
             style={{ border: 0 }}

@@ -18,7 +18,7 @@ const Testimonials = () => {
       location: "Lucknow",
       caseType: "Divorce & Custody",
       rating: 5,
-      text: "Going through a divorce was the hardest phase of my life. Priya ma'am at Samvidhi guided me through every step with compassion and strong legal support. They fought for my custody rights and we got a favorable outcome. Forever grateful to this team.",
+      text: "Going through a divorce was the hardest phase of my life. Pragya ma'am at Samvidhi guided me through every step with compassion and strong legal support. They fought for my custody rights and we got a favorable outcome. Forever grateful to this team.",
     },
     {
       name: "Amit Srivastava",
@@ -39,14 +39,14 @@ const Testimonials = () => {
       location: "Varanasi",
       caseType: "Criminal Defense",
       rating: 5,
-      text: "My brother was falsely implicated in a criminal case. We were desperate for help. Puneet sir took the case, prepared a strong defense, and got bail within the first hearing. His courtroom presence and legal knowledge are impressive.",
+      text: "My brother was falsely implicated in a criminal case. We were desperate for help. The Samvidhi team took the case, prepared a strong defense, and got bail within the first hearing. Their courtroom presence and legal knowledge are impressive.",
     },
     {
       name: "Anita Mishra",
       location: "Lucknow",
       caseType: "Domestic Violence",
       rating: 5,
-      text: "Samvidhi Legal Solutions gave me the strength to fight for my rights. Priya ma'am handled my domestic violence case with sensitivity and determination. I now have a protection order and feel safe. They truly empower justice.",
+      text: "Samvidhi Legal Solutions gave me the strength to fight for my rights. Pragya ma'am handled my domestic violence case with sensitivity and determination. I now have a protection order and feel safe. They truly empower justice.",
     },
     {
       name: "Ravi Kumar Yadav",

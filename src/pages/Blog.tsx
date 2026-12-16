@@ -20,7 +20,7 @@ const Blog = () => {
       title: "Divorce Proceedings in India: What You Need to Know",
       excerpt:
         "Navigating divorce can be overwhelming. This guide covers the types of divorce, grounds, procedure, maintenance, and child custody provisions under Indian law.",
-      author: "Adv. Pragya Phatak",
+      author: "Adv. Pragya Pathak",
       date: "July 28, 2026",
       readTime: "10 min read",
       category: "Family Law",
@@ -30,7 +30,7 @@ const Blog = () => {
       title: "How to File a Consumer Complaint: Step-by-Step Guide",
       excerpt:
         "Consumer protection laws in India empower buyers to seek redressal. Learn how to file a complaint, what documents you need, and what remedies are available.",
-      author: "Adv. Pragya Phatak",
+      author: "Adv. Pragya Pathak",
       date: "July 15, 2026",
       readTime: "6 min read",
       category: "Consumer Protection",
@@ -60,7 +60,7 @@ const Blog = () => {
       title: "Tenant Rights and Landlord Obligations Under Indian Law",
       excerpt:
         "Rent disputes are common in urban India. Understand the rights and obligations of both tenants and landlords, eviction procedures, and rent control laws.",
-      author: "Adv. Pragya Phatak",
+      author: "Adv. Pragya Pathak",
       date: "June 8, 2026",
       readTime: "7 min read",
       category: "Property Law",

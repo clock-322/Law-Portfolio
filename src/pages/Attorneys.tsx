@@ -9,28 +9,28 @@ import PriyaImg from "../img/priya.jpeg";
 const Attorneys = () => {
   const teamMembers = [
     {
-      name: "Adv. Puneet Kumar Pathak",
+      name: "Adv. Pragya Pathak",
       role: "Founder & Managing Partner",
+      image: PriyaImg,
+      specializations: ["Family Law", "Consumer Protection", "Property Disputes", "Documentation", "Corporate Law"],
+      education: "B.A. LL.B.",
+      experience: "5+ Years",
+      courts: "District Courts, Family Courts, Consumer Forums",
+      bio: "Advocate Pragya Pathak is the founder and managing partner of Samvidhi Legal Solutions LLP. Known for her empathetic approach and sharp legal acumen, she handles diverse legal matters with discretion and dedication. Pragya has represented numerous clients across family law, consumer protection, property disputes, and corporate matters. Her strength lies in her ability to balance compassion with strategic legal advocacy. She is also adept at legal drafting and documentation, ensuring all legal instruments are precise and comprehensive.",
+      email: "samvidhilegalsolutionsllp@gmail.com",
+      phone: "+91 94243 15606",
+    },
+    {
+      name: "Adv. Puneet Kumar Pathak",
+      role: "Partner",
       image: PuneetImg,
       specializations: ["Civil Litigation", "Criminal Defense", "Corporate Law", "Constitutional Law"],
       education: "B.A. LL.B.",
       experience: "7+ Years",
       courts: "District Courts, High Court of Allahabad",
-      bio: "Advocate Puneet Kumar Pathak is the founder and managing partner of Samvidhi Legal Solutions LLP. With extensive experience in civil and criminal litigation, he has established a reputation for strategic legal thinking and client-centered advocacy. Puneet is known for his meticulous case preparation, confident courtroom presence, and ability to navigate complex legal challenges. He has successfully represented clients in hundreds of cases across District Courts and the High Court of Allahabad. His practice encompasses a broad range of legal areas including civil disputes, criminal defense, corporate advisory, and constitutional matters.",
+      bio: "Advocate Puneet Kumar Pathak is a partner at Samvidhi Legal Solutions LLP. With extensive experience in civil and criminal litigation, he has established a reputation for strategic legal thinking and client-centered advocacy. Puneet is known for his meticulous case preparation, confident courtroom presence, and ability to navigate complex legal challenges. He has successfully represented clients in hundreds of cases across District Courts and the High Court of Allahabad. His practice encompasses civil disputes, criminal defense, corporate advisory, and constitutional matters.",
       email: "samvidhilegalsolutionsllp@gmail.com",
-      phone: "+91 98765 43210",
-    },
-    {
-      name: "Adv. Pragya Phatak",
-      role: "Associate",
-      image: PriyaImg,
-      specializations: ["Family Law", "Consumer Protection", "Property Disputes", "Documentation"],
-      education: "B.A. LL.B.",
-      experience: "5+ Years",
-      courts: "District Courts, Family Courts, Consumer Forums",
-      bio: "Advocate Pragya Phatak is an associate at Samvidhi Legal Solutions LLP, specializing in family and matrimonial law, consumer protection, and property disputes. Known for her empathetic approach and sharp legal acumen, she handles sensitive family matters with discretion and dedication. Pragya has represented numerous clients in divorce proceedings, custody battles, domestic violence cases, and consumer complaints. Her strength lies in her ability to balance compassion with aggressive legal advocacy. She is also adept at legal drafting and documentation, ensuring all legal instruments are precise and comprehensive.",
-      email: "samvidhilegalsolutionsllp@gmail.com",
-      phone: "+91 98765 43211",
+      phone: "+91 94243 15606",
     },
   ];
 
